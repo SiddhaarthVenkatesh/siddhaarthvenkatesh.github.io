@@ -1,17 +1,15 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
+  name: "Siddhaarth Venkatesh",
+  description: "Portfolio website of Siddhaarth Venkatesh",
   accentColor: "#1d4ed8",
   social: {
-    email: "your-email@example.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
-    twitter: "https://x.com/rfitzio",
-    github: "https://github.com/RyanFitzgerald",
+    email: "siddhaarth.venkatesh@gmail.com",
+    linkedin: "https://www.linkedin.com/in/siddhaarth-venkatesh-02bb91381/",
+    instagram: "https://www.instagram.com/enlightenedone2255/",
   },
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "I'm a creative writing student at San Jose State University and a part-time voice actor. I'm looking for writing opportunities in scriptwriting, fiction, and creative nonfiction.",
+  skills: ["Script-Writing", "Voice Acting", "Creative Writing"],
   projects: [
     {
       name: "AI Dev Roundup Newsletter",
