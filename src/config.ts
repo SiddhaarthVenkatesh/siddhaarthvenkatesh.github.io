@@ -12,23 +12,23 @@ export const siteConfig = {
   skills: ["Script-Writing", "Voice Acting", "Creative Writing"],
   projects: [
     {
-      name: "AI Dev Roundup Newsletter",
+      name: "Commeration Zine Story",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
+        "A short story from I submitted to sjsu's commeration zine, in Spring of 2026",
       link: "https://aidevroundup.com/?ref=devportfolio",
       skills: ["React", "Node.js", "AWS"],
     },
     {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
+      name: "AO3 Stories",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
+        "This is a collection of ao3 stories I have wrote which have been helping me hone my skills as a writer",
       link: "https://fullstackextensions.com/?ref=devportfolio",
       skills: ["React", "Node.js", "AWS"],
     },
     {
-      name: "ExtensionKit",
+      name: "Voice Acting Channel",
       description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
+        "This houses my channel, as well as a playlist which has many videos I have voice acted in throughout the years",
       link: "https://extensionkit.io/?ref=devportfolio",
       skills: ["React", "Node.js", "AWS"],
     },
