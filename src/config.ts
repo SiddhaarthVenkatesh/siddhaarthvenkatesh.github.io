@@ -15,7 +15,7 @@ export const siteConfig = {
       name: "Commeration Zine Story",
       description:
         "A short story I submitted to SJSU's Commeration Zine, in Spring of 2026",
-      link: "public/CommemorationZineEdit.pdf",
+      link: "/CommemorationZineEdit.pdf",
       // skills: ["React", "Node.js", "AWS"],
     },
     {
